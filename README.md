@@ -1,28 +1,53 @@
 ## Nightly Builds
 
-### Latest (v4.4.0-2026.12.23) (2026-12-23)
+### Latest (v4.4.0-2026.12.24) (2026-12-24)
 | Platform                 | Installer Type     | Download Link |
 |--------------------------|-------------------|--------------|
-| **Linux (Ubuntu/Debian)** | Installer (arm64) (.deb) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_linux.deb) |
-| **Linux (RPM - Fedora/RedHat)** | Installer (aarch64) (.rpm) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_aarch64_linux.rpm) |
-| **Linux (AppImage)** | Portable (arm64) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_linux.AppImage) |
-| **Linux (Ubuntu/Debian)** | Installer (amd64) (.deb) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_amd64_linux.deb) |
-| **Linux (AppImage)** | Portable (x86_64) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x86_64_linux.AppImage) |
-| **Linux (RPM - Fedora/RedHat)** | Installer (x86_64) (.rpm) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x86_64_linux.rpm) |
-| **CLI** | npm Tarball (.tgz) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/usebruno-cli-4.4.0.tgz) |
-| **Mac x64** | Package (.pkg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.pkg) |
-| **Mac Apple Silicon** | Installer (.dmg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.dmg) |
-| **Mac x64** | Installer (.dmg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.dmg) |
-| **Mac Apple Silicon** | Package (.pkg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.pkg) |
-| **Mac Apple Silicon** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.zip) |
-| **Mac x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.zip) |
-| **Windows x64** | Installer (.exe) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_win.exe) |
-| **Windows x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_win.zip) |
+| **CLI** | npm Tarball (.tgz) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/usebruno-cli-4.4.0.tgz) |
+| **Linux (AppImage)** | Portable (x86_64) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x86_64_linux.AppImage) |
+| **Linux (Ubuntu/Debian)** | Installer (arm64) (.deb) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_linux.deb) |
+| **Linux (RPM - Fedora/RedHat)** | Installer (aarch64) (.rpm) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_aarch64_linux.rpm) |
+| **Linux (AppImage)** | Portable (arm64) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_linux.AppImage) |
+| **Linux (Ubuntu/Debian)** | Installer (amd64) (.deb) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_amd64_linux.deb) |
+| **Linux (RPM - Fedora/RedHat)** | Installer (x86_64) (.rpm) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x86_64_linux.rpm) |
+| **Mac x64** | Installer (.dmg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x64_mac.dmg) |
+| **Mac x64** | Package (.pkg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x64_mac.pkg) |
+| **Mac Apple Silicon** | Installer (.dmg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_mac.dmg) |
+| **Mac Apple Silicon** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_mac.zip) |
+| **Mac Apple Silicon** | Package (.pkg) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_mac.pkg) |
+| **Windows x64** | Installer (.exe) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x64_win.exe) |
+| **Windows x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x64_win.zip) |
+| **Mac x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_x64_mac.zip) |
+| **Windows arm64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_win.zip) |
+| **Windows arm64** | Installer (.exe) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.24/bruno_4.4.0_arm64_win.exe) |
 
 ---
 
 Previous Releases
 
+<details>
+
+<summary>2026-12-23 - [v4.4.0-2026.12.23]</summary>
+
+| Platform | Installer Type | Download Link |
+|----------|---------------|--------------|
+| **Linux (Ubuntu/Debian)** | Installer (arm64) (.deb) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_linux.deb) |
+| **Linux (RPM - Fedora/RedHat)** | Installer (aarch64) (.rpm) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_aarch64_linux.rpm) |
+| **Linux (AppImage)** | Portable (arm64) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_linux.AppImage) |
+| **Linux (Ubuntu/Debian)** | Installer (amd64) (.deb) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_amd64_linux.deb) |
+| **Linux (AppImage)** | Portable (x86_64) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x86_64_linux.AppImage) |
+| **Linux (RPM - Fedora/RedHat)** | Installer (x86_64) (.rpm) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x86_64_linux.rpm) |
+| **CLI** | npm Tarball (.tgz) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/usebruno-cli-4.4.0.tgz) |
+| **Mac x64** | Package (.pkg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.pkg) |
+| **Mac Apple Silicon** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.dmg) |
+| **Mac x64** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.dmg) |
+| **Mac Apple Silicon** | Package (.pkg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.pkg) |
+| **Mac Apple Silicon** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_arm64_mac.zip) |
+| **Mac x64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_mac.zip) |
+| **Windows x64** | Installer (.exe) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_win.exe) |
+| **Windows x64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.23/bruno_4.4.0_x64_win.zip) |
+
+</details>
 <details>
 
 <summary>2026-12-22 - [v4.4.0-2026.12.22]</summary>
@@ -2310,30 +2335,5 @@ Previous Releases
 | **Mac x64** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.05/bruno_4.1.0_x64_mac.dmg) |
 | **Mac Apple Silicon** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.05/bruno_4.1.0_arm64_mac.dmg) |
 | **Mac x64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.05/bruno_4.1.0_x64_mac.zip) |
-
-</details>
-<details>
-
-<summary>2026-08-04 - [v4.1.0-2026.08.04]</summary>
-
-| Platform | Installer Type | Download Link |
-|----------|---------------|--------------|
-| **CLI** | npm Tarball (.tgz) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/usebruno-cli-4.1.0.tgz) |
-| **Windows x64** | Installer (.exe) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x64_win.exe) |
-| **Windows x64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x64_win.zip) |
-| **Windows arm64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_win.zip) |
-| **Windows arm64** | Installer (.exe) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_win.exe) |
-| **Linux (AppImage)** | Portable (x86_64) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x86_64_linux.AppImage) |
-| **Linux (Ubuntu/Debian)** | Installer (arm64) (.deb) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_linux.deb) |
-| **Linux (Ubuntu/Debian)** | Installer (amd64) (.deb) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_amd64_linux.deb) |
-| **Linux (RPM - Fedora/RedHat)** | Installer (aarch64) (.rpm) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_aarch64_linux.rpm) |
-| **Linux (AppImage)** | Portable (arm64) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_linux.AppImage) |
-| **Linux (RPM - Fedora/RedHat)** | Installer (x86_64) (.rpm) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x86_64_linux.rpm) |
-| **Mac Apple Silicon** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_mac.dmg) |
-| **Mac Apple Silicon** | Package (.pkg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_mac.pkg) |
-| **Mac x64** | Installer (.dmg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x64_mac.dmg) |
-| **Mac Apple Silicon** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_arm64_mac.zip) |
-| **Mac x64** | Package (.pkg) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x64_mac.pkg) |
-| **Mac x64** | Portable (.zip) | [🔗 Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.1.0-2026.08.04/bruno_4.1.0_x64_mac.zip) |
 
 </details>
