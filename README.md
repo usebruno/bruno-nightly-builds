@@ -18,6 +18,8 @@
 | **Mac x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.31/bruno_4.4.0_x64_mac.zip) |
 | **Windows arm64** | Installer (.exe) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.31/bruno_4.4.0_arm64_win.exe) |
 | **Windows arm64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.31/bruno_4.4.0_arm64_win.zip) |
+| **Windows x64** | Portable (.zip) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.31/bruno_4.4.0_x64_win.zip) |
+| **Windows x64** | Installer (.exe) | [Download](https://github.com/usebruno/bruno-nightly-builds/releases/download/v4.4.0-2026.12.31/bruno_4.4.0_x64_win.exe) |
 
 ---
 
